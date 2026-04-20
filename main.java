@@ -9,7 +9,7 @@ public class UserController {
     private Connection connection;
     private String unusedVariable;
     
-    // Потенциальные проблемы: SQL-инъекция, NPE, неиспользуемая переменная, сложный метод
+    // Потенциальные проблемы: SQL-инъекция, NPE, неиспользуемая переменная, сложный метод 1
     @GetMapping("/user")
     public String getUserData(@RequestParam String userId) {
         String query = "SELECT * FROM users WHERE id = " + userId; // УЯЗВИМОСТЬ: SQL-инъекция
